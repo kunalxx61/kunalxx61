@@ -3,11 +3,11 @@
 <h3 align="center">
 🎓 Third Year Computer Science Engineering Student |
 🤖 AI & Machine Learning Enthusiast |
-💻 Front-End Developer
+💻 Python Developer
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Computer+Science+Engineering+Student;Learning+AI+%26+Machine+Learning;HTML5+%7C+CSS+%7C+JavaScript;Always+Learning+New+Technologies+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub!;AI+%26+Machine+Learning+Enthusiast;Python+Developer;Building+Real+World+ML+Projects;Always+Learning+New+Technologies+🚀"/>
 </p>
 
 ---
@@ -18,13 +18,38 @@
 
 🤖 Passionate about Artificial Intelligence & Machine Learning
 
-🌐 Learning Front-End Web Development
+🐍 Python Developer
 
-📚 Currently Learning CSS & JavaScript
+💡 Interested in Machine Learning, Data Science and AI Applications
 
-💡 Love Building AI Based Projects
+🚀 Currently building real-world AI/ML projects
 
-🚀 Always Learning Something New
+🌱 Learning Streamlit, Scikit-learn and Data Science
+
+---
+
+# 🚀 Featured Project
+
+## 📧 AI Powered Spam Email Detector
+
+A Machine Learning based Email Spam Detection System built using **Python**, **TF-IDF**, **Logistic Regression** and **Streamlit**.
+
+### Features
+
+- Spam & Not Spam Detection
+- 98.60% Accuracy
+- Streamlit Web App
+- Tkinter Desktop GUI
+- Logistic Regression
+- TF-IDF Vectorizer
+
+🔗 **Live Demo**
+
+https://spam-email-detector-kunal.streamlit.app
+
+🔗 **GitHub Repository**
+
+https://github.com/kunalxx61/Spam-Email-Detector
 
 ---
 
@@ -40,19 +65,7 @@
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-
-
 </p>
-
----
-
-# 🎓 Education
-
-🎓 **Bachelor of Technology (B.Tech)**
-
-💻 Computer Science Engineering
-
-📍 Third Year Student
 
 ---
 
@@ -70,19 +83,17 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=mysql,vscode,git,github"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql"/>
 
 </p>
 
-### Libraries
+### AI / ML
 
-- 🐼 Pandas
-- 🔢 NumPy
-- 📊 SciPy
-
-### Design
-
-- 🎨 Canva
+- Scikit-learn
+- Pandas
+- NumPy
+- Streamlit
+- Joblib
 
 ---
 
@@ -90,9 +101,9 @@
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kunalxx61&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=kunalxx61&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -102,7 +113,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalxx61&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -112,17 +123,7 @@
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&row=1&column=6"/>
-
-</p>
-
----
-
-# 🐍 Pac-Man Contribution Graph
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://github-profile-trophy.vercel.app/?username=kunalxx61&theme=tokyonight&row=1&column=6"/>
 
 </p>
 
@@ -132,7 +133,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kunalxx61&theme=tokyo-night"/>
 
 </p>
 
@@ -142,44 +143,30 @@
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=00E5FF&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=kunalxx61&label=Profile+Views&color=00E5FF&style=for-the-badge"/>
 
 </p>
 
 ---
 
-# 💡 Currently Learning
+# 🌱 Currently Learning
 
-✨ Artificial Intelligence
-
-✨ Machine Learning
-
-✨ CSS
-
-✨ JavaScript
-
-✨ Data Science
-
----
-
-# 🚀 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,mysql,git,github,vscode"/>
-
-</p>
+- Machine Learning
+- Data Science
+- Streamlit
+- Scikit-learn
+- Deep Learning
 
 ---
 
 # ⚡ Fun Fact
 
-> "The best way to predict the future is to build it."
+> "Every project teaches something new—keep building and keep learning."
 
 ---
 
 <h3 align="center">
 
-⭐ Thank You for Visiting My Profile ⭐
+⭐ Thanks for visiting my profile! ⭐
 
 </h3>
